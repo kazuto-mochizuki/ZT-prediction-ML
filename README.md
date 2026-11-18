@@ -28,4 +28,4 @@ pip install numpy pandas scipy scikit-learn matplotlib pymatgen matminer
 2. Open the notebook in Jupyter or Google Colab and run the cells **in order**, from top to bottom.
 3. Model evaluation statistics are printed, and the plots are saved as `.tiff` files in the working directory.
 
-The notebook uses fixed Random Forest hyperparameters by default (`RUN_GRID_SEARCH = False`). For dopant screening, the input features `p/n`, `peak_category`, and `monotonic` are assigned fixed values of 0, based on empirical assumptions for the target material system.
+The notebook uses fixed Random Forest hyperparameters by default (`RUN_GRID_SEARCH = False`). For dopant-screening predictions, the auxiliary variables p/n, peak_category, and monotonic were fixed to 0, corresponding to the intended low-temperature n-type thermoelectric system.
