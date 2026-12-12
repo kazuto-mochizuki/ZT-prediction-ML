@@ -34,7 +34,7 @@ The notebook uses fixed Random Forest hyperparameters by default (`RUN_GRID_SEAR
 
 If you use this code in your research, please cite the associated publication:
 
-Dopant Engineering Coupled with Defect-Informed Compositional Control for High Thermoelectric Performance in n-Type S-Substituted Bi2Te3.
+Dopant engineering coupled with defect-informed compositional control for high thermoelectric performance in n-type S-substituted Bi2Te3.
 
 *Nano Energy*.
 
