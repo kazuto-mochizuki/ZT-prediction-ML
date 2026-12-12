@@ -29,3 +29,13 @@ pip install numpy pandas scipy scikit-learn matplotlib pymatgen matminer
 3. Model evaluation statistics are printed, and the plots are saved as `.tiff` files in the working directory.
 
 The notebook uses fixed Random Forest hyperparameters by default (`RUN_GRID_SEARCH = False`). For dopant-screening predictions, the auxiliary variables p/n, peak_category, and monotonic were fixed to 0, corresponding to the intended low-temperature n-type thermoelectric system.
+
+## Citation
+
+If you use this code in your research, please cite the associated publication:
+
+Dopant Engineering Coupled with Defect-Informed Compositional Control for High Thermoelectric Performance in n-Type S-Substituted Bi2Te3.
+
+*Nano Energy*.
+
+https://doi.org/10.1016/j.nanoen.2026.112697
